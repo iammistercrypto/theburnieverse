@@ -9,7 +9,7 @@ Interactive 3D community world and lore platform on Base, powered by the Quantum
 
 **Live:** [theburnieverse.vercel.app](https://theburnieverse.vercel.app) · [bernieverse.com](https://burnieverse.com)
 
----
+--- 
 
 ## What this is
 
