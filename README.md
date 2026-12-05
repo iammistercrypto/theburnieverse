@@ -7,7 +7,7 @@
 
 Interactive 3D community world and lore platform on Base, powered by the Quantum Hive agent system.
 
-**Live:** [theburnieverse.vercel.app](https://theburnieverse.vercel.app) · [bernieverse.com](https://bernieverse.com)
+**Live:** [theburnieverse.vercel.app](https://theburnieverse.vercel.app) · [bernieverse.com](https://burnieverse.com)
 
 ---
 
